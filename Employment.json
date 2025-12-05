@@ -1,0 +1,52 @@
+{
+  "Employee": {
+    "employee_id": {
+      "type": "int",
+      "description": "Unique ID",
+      "value":101
+    },
+    "name": {
+      "type": "string",
+      "description": "Employee full name",
+      "value":"Rajesh"
+    },
+    "department": {
+      "type": "string",
+      "description": "Department name (HR, IT, etc.)",
+      "value":"HR"
+    },
+    "salary": {
+      "type": "float",
+      "description": "Employee salary",
+      "value":65000.00
+    },
+    "email": {
+      "type": "string",
+      "description": "Official email",
+      "value":"rajesh@company.com"
+    },
+    "phone": {
+      "type": "string",
+      "description": "Phone number",
+      "value":"9876543210"
+    }
+  },
+
+  "Department": {
+    "department_id": {
+      "type": "int",
+      "description": "Unique Department ID",
+      "value":20
+    },
+    "name": {
+      "type": "string",
+      "description": "Department name",
+      "value":"Human Resources"
+    },
+    "location": {
+      "type": "string",
+      "description": "Department location",
+      "value":"Head Office -2nd Floor"
+    }
+  }
+}
